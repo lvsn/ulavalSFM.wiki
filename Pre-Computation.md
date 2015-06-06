@@ -1,4 +1,1 @@
-Pre-Computation
----------------
-
-Complete the computation when it's done.
+Complete the precomputation it's done
