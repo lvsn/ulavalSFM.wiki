@@ -1,6 +1,3 @@
-Lowe's sift points search
--------------------------
-
 #### What's a sift point?
 
 On a given image, a Scale-invariant feature transform (sift) is a point of interest with characteristics that will be mostly identical in another image that consists of the geometric transformation of the first.
