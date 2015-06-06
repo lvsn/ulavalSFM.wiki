@@ -1,4 +1,5 @@
-Welcome to the ulavalSFM wiki!
+ulavalSFM
+---------
 
 1. [What is ulavalSFM ?](#what)
 2. [Precomputation](#pre)
