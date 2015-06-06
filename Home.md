@@ -1,5 +1,4 @@
-ulavalSFM
----------
+![](https://github.com/lvsn/ulavalSFM/blob/master/images/ulavalSFMlogo.png)
 
 1. [What is ulavalSFM ?](#what)
 2. [Precomputation](#pre)
